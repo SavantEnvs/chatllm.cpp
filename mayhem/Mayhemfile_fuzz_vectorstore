@@ -1,0 +1,9 @@
+project: savantenvs/chatllm.cpp
+target: fuzz_vectorstore
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vectorstore/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_vectorstore
+    libfuzzer: true
+    timeout: 10
